@@ -1,0 +1,40 @@
+{ pkgs, inputs, ... }:
+
+{
+    home.packages = with pkgs; [
+      thunar
+      pulseaudio
+      gnome-network-displays
+      rclone
+      libsecret
+      wev
+      motrix
+      hyprshot
+      libnotify
+      localsend
+      kdePackages.filelight
+      unrar
+      pavucontrol
+      mpv
+      aria2
+      zip
+      imagemagick
+      img2pdf
+      tesseract
+      zbar
+      fastfetch
+      matugen
+      kitty
+      gnirehtet
+      brightnessctl
+      playerctl
+      wl-clipboard
+      mission-center
+      ns-usbloader
+      simple-scan
+      evtest
+      jq
+      gcc
+      yt-dlp
+    ];
+  }

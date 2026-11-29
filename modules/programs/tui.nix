@@ -1,0 +1,11 @@
+{ pkgs, inputs, ... }:
+
+{
+    home.packages = with pkgs; [
+      bluetui
+      wiremix
+      inputs.wlctl.packages.${pkgs.stdenv.hostPlatform.system}.default
+      yazi
+      btop
+    ];
+  }

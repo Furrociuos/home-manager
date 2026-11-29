@@ -1,0 +1,29 @@
+[include]
+files = [
+"./configs/binds.toml",
+"./configs/input.toml",
+"./configs/rules.toml",
+"./configs/general.toml",
+"./configs/layouts.toml",
+"./configs/animations.toml",
+"./configs/monitors.toml",
+"./configs/scratchpads.toml",
+"./configs/appearance.toml"
+]
+
+[include.optional]
+
+files = ["noctalia.toml"]
+
+[general]
+autostart = [
+  "dms run",
+  "steam -silent",
+  "sleep 1s && discord --start-minimized",
+  "uget-gtk",
+  "antimicrox --hidden --no-tray",
+  "ferdium",
+  "udiskie",
+  "walker --gapplication-service",
+]                                 
+
